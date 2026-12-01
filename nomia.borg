@@ -49,6 +49,9 @@
  (section authority-and-content
   (doc "Instructions, procedures, domain knowledge, and capability evidence have different authorities and never silently promote into one another")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/model.ml" "lib/source.ml" "test/test_source.ml")
   (verify
    (smoke
@@ -82,6 +85,9 @@
  (section source-and-release
   (doc "Markdown rules with typed metadata and native skills compile into one immutable, content-addressed release")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "policy.yaml" "lib/canonical.ml" "lib/release.ml" "test/test_release.ml")
   (verify
    (smoke
@@ -126,6 +132,9 @@
  (section deterministic-composition
   (doc "One PolicySet resolves organization release, an ordered root and project fragment chain, selected role, adapter capabilities, and valid exceptions")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/compose.ml" "lib/explain.ml" "test/test_compose.ml")
   (verify
    (smoke
@@ -169,6 +178,9 @@
  (section monorepo-project-contexts
   (doc "One monorepo checkout resolves a repository-root fragment plus exactly one selected project fragment without sibling leakage")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/compose.ml" "lib/render_generic.ml" "lib/render_erde.ml" "lib/sync.ml" "test/test_compose.ml" "test/test_render.ml" "test/test_sync.ml" "scripts/verify_nomia.sh")
   (verify
    (smoke
@@ -218,6 +230,9 @@
  (section agentctl-core
   (doc "The first CLI validates policy source, renders native artifacts offline, and explains their provenance")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "bin/agentctl.ml" "lib/render.ml" "test/test_render.ml" "test/test_cli.ml")
   (verify
    (smoke
@@ -262,6 +277,9 @@
  (section synchronized-distribution
   (doc "Sync materializes a rendered release atomically and doctor reports drift and enforcement coverage")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/store.ml" "lib/sync.ml" "test/test_sync.ml")
   (verify
    (smoke
@@ -305,6 +323,9 @@
  (section native-adapters
   (doc "Generic AGENTS.md, OpenCode, and later Saguaro use native configuration with tested feature matrices")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/render_generic.ml" "lib/render_opencode.ml" "lib/render_saguaro.ml" "adapters/generic-agents.yaml" "adapters/opencode.yaml" "adapters/saguaro.yaml")
   (verify
    (smoke
@@ -344,6 +365,9 @@
  (section erde-adapter
   (doc "Organization core, shared memory lifecycle, and role charter compose into Erde's stable framework segment without replacing role policy")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/render_erde.ml" "fragments/erde-memory-contract.md" "../erde/lib/prompt.ml" "../erde/bin/erde.ml" "../erde/test/test_policy.ml")
   (verify
    (smoke
@@ -390,6 +414,9 @@
  (section skills
   (doc "A small reviewed skill set carries detailed procedures while the core carries only universal rules")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "skills/verify-change/SKILL.md" "skills/review-change/SKILL.md" "skills/setup-ocaml/SKILL.md")
   (verify
    (smoke
@@ -422,6 +449,9 @@
  (section mechanical-enforcement
   (doc "Advisory, gate, consent, and prohibition classes map to the strongest controls each host actually supports")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/enforcement.ml" "bin/agentctl.ml" "test/test_enforcement.ml")
   (verify
    (smoke
@@ -461,6 +491,9 @@
  (section acceptance-and-evaluation
   (doc "Offline deterministic gates prove construction and isolation before any optional model-based evaluation")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "scripts/verify_nomia.sh" "../scripts/monorepo-deploy.yml")
   (verify
    (smoke
@@ -502,6 +535,9 @@
  (section seed-organization-core
   (doc "The first policy corpus contains ten narrow proposed rules, activated only after owners ratify them")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "rules/engineering.read-first.md" "rules/engineering.scope.md" "rules/security.credentials.md" "rules/security.untrusted-input.md" "rules/operations.authority.md")
   (verify
    (smoke
@@ -540,6 +576,9 @@
  (section optional-mcp
   (doc "A later read-only MCP adapter serves the same immutable releases for discovery and lookup, never a separate policy authority")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "lib/mcp.ml" "test/test_mcp.ml")
   (verify
    (smoke
@@ -571,6 +610,9 @@
  (section non-goals
   (doc "The component does not become a universal agent, session bus, or unattended global learning service")
   (status implemented)
+  (execution
+   (scope m1)
+   (kind code))
   (implements "README.md" "bin/agentctl.ml")
   (verify
    (smoke
