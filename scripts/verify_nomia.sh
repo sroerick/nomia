@@ -345,4 +345,5 @@ else
 fi
 
 printf '\nnomia gate: %d passed, %d failed\n' "$pass" "$fail"
+printf 'COUNTS run=%d passed=%d failed=%d skipped=0\n' $((pass + fail)) "$pass" "$fail"
 [ "$fail" -eq 0 ]
